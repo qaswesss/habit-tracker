@@ -6,14 +6,9 @@
 }
 
 body {
-    background-image: url('Airbrush-IMAGE-ENHANCER-1796042688301-1796042688301.png'); /* Сюда впиши точное имя файла, которое ты загрузила */
-    background-size: cover; /* Растягивает картинку на весь экран */
-    background-position: center; /* Центрирует картинку */
-    background-attachment: fixed; /* Чтобы при прокрутке картинка не уезжала, а стояла на месте */
-    background-color: #C3CCD8; /* Резервный цвет, если картинка не загрузится */
+    background-color: #C3CCD8;
     color: #1A1B1F;
     padding: 20px;
-
 }
 
 .container {
@@ -37,19 +32,16 @@ button {
     font-size: 14px;
 }
 
-/* Основные кнопки (Добавить, Сохранить) - пыльно-синие */
 .btn-primary {
     background-color: #8B9CBA;
     color: white;
 }
 
-/* Кнопка Отмена - темный графит */
 .btn-secondary {
     background-color: #1A1B1F;
     color: white;
 }
 
-/* Кнопка Удалить - оставил темно-бордовый, чтобы выделялась (или можно #1A1B1F) */
 .btn-danger {
     background-color: #9c2d0b;
     color: white;
@@ -57,7 +49,6 @@ button {
     font-size: 12px;
 }
 
-/* Кнопка Редактировать - жемчужно-белая с темным текстом */
 .btn-warning {
     background-color: #EEEEEE;
     color: #1A1B1F;
@@ -66,7 +57,6 @@ button {
     border: 1px solid #C3CCD8;
 }
 
-/* Кнопка Сбросить - пыльно-синяя */
 .btn-reset {
     background-color: #8B9CBA;
     color: white;
@@ -81,10 +71,10 @@ button {
 }
 
 .habit-card {
-    background: #EEEEEE; /* Жемчужно-белый фон карточки */
+    background: #EEEEEE;
     border-radius: 10px;
     padding: 15px 20px;
-    border-left: 6px solid #8B9CBA; /* Пыльно-синяя полоска */
+    border-left: 6px solid #8B9CBA;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
@@ -103,7 +93,7 @@ button {
 }
 
 .badge-warning {
-    background: #1A1B1F; /* Темная плашка "Запущена" */
+    background: #1A1B1F;
     color: white;
     padding: 2px 6px;
     border-radius: 4px;
@@ -113,7 +103,7 @@ button {
 }
 
 .progress-container {
-    background: #C3CCD8; /* Фон полосы прогресса - светло-серый */
+    background: #C3CCD8;
     border-radius: 10px;
     height: 22px;
     margin: 10px 0;
@@ -137,7 +127,6 @@ button {
     margin-top: 10px;
 }
 
-/* Кнопка +1 - темный графит (если хочешь оставить зеленую, верни #63a83b) */
 .plus-btn {
     background: #1A1B1F;
     color: white;
@@ -164,7 +153,6 @@ button {
     margin-top: 5px;
 }
 
-/* Дни календаря - светло-серые, цифры темные */
 .calendar-day {
     aspect-ratio: 1;
     display: flex;
@@ -194,7 +182,7 @@ button {
 }
 
 .modal-content {
-    background: #EEEEEE; /* Жемчужно-белый фон окна */
+    background: #EEEEEE;
     padding: 20px;
     border-radius: 10px;
     width: 100%;
