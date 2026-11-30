@@ -6,8 +6,8 @@
 }
 
 body {
-    background-color: #c3d8d6;
-    color: #145e6b;
+    background-color: #C3CCD8; /* Светло-серо-голубой фон */
+    color: #1A1B1F; /* Темный графит для текста */
     padding: 20px;
 }
 
@@ -32,33 +32,39 @@ button {
     font-size: 14px;
 }
 
+/* Основные кнопки (Добавить, Сохранить) - пыльно-синие */
 .btn-primary {
-    background-color: #1e527c;
-    color: rgb(206, 223, 224);
+    background-color: #8B9CBA;
+    color: white;
 }
 
+/* Кнопка Отмена - темный графит */
 .btn-secondary {
-    background-color: #613333;
-    color: rgb(245, 227, 227);
+    background-color: #1A1B1F;
+    color: white;
 }
 
+/* Кнопка Удалить - оставил темно-бордовый, чтобы выделялась (или можно #1A1B1F) */
 .btn-danger {
     background-color: #9c2d0b;
-    color: rgb(250, 239, 239);
-    padding: 5px 10px;
-    font-size: 12px;
-}
-
-.btn-warning {
-    background-color: #c09d70;
     color: white;
     padding: 5px 10px;
     font-size: 12px;
 }
 
+/* Кнопка Редактировать - жемчужно-белая с темным текстом */
+.btn-warning {
+    background-color: #EEEEEE;
+    color: #1A1B1F;
+    padding: 5px 10px;
+    font-size: 12px;
+    border: 1px solid #C3CCD8;
+}
+
+/* Кнопка Сбросить - пыльно-синяя */
 .btn-reset {
-    background-color: #5c210f;
-    color: rgb(240, 231, 229);
+    background-color: #8B9CBA;
+    color: white;
     padding: 5px 10px;
     font-size: 12px;
 }
@@ -70,10 +76,10 @@ button {
 }
 
 .habit-card {
-    background: #ffffff;
+    background: #EEEEEE; /* Жемчужно-белый фон карточки */
     border-radius: 10px;
     padding: 15px 20px;
-    border-left: 6px solid #2196F3;
+    border-left: 6px solid #8B9CBA; /* Пыльно-синяя полоска */
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
@@ -88,11 +94,12 @@ button {
 .habit-title {
     font-size: 25px;
     font-weight: bold;
+    color: #1A1B1F;
 }
 
 .badge-warning {
-    background: #9fe081;
-    color: #0b1d03;
+    background: #1A1B1F; /* Темная плашка "Запущена" */
+    color: white;
     padding: 2px 6px;
     border-radius: 4px;
     font-size: 15px;
@@ -101,7 +108,7 @@ button {
 }
 
 .progress-container {
-    background: #1d47cf67;
+    background: #C3CCD8; /* Фон полосы прогресса - светло-серый */
     border-radius: 10px;
     height: 22px;
     margin: 10px 0;
@@ -113,7 +120,7 @@ button {
     display: flex;
     align-items: center;
     justify-content: center;
-    color: rgb(211, 228, 201);
+    color: white;
     font-size: 13px;
     font-weight: bold;
 }
@@ -125,9 +132,10 @@ button {
     margin-top: 10px;
 }
 
+/* Кнопка +1 - темный графит (если хочешь оставить зеленую, верни #63a83b) */
 .plus-btn {
-    background: #63a83b;
-    color: rgb(250, 239, 234);
+    background: #1A1B1F;
+    color: white;
     font-size: 20px;
     font-weight: bold;
     width: 42px;
@@ -140,7 +148,7 @@ button {
 
 .stats-info {
     font-size: 20px;
-    color: #362211dc;
+    color: #1A1B1F;
     margin-bottom: 10px;
 }
 
@@ -151,6 +159,7 @@ button {
     margin-top: 5px;
 }
 
+/* Дни календаря - светло-серые, цифры темные */
 .calendar-day {
     aspect-ratio: 1;
     display: flex;
@@ -158,8 +167,8 @@ button {
     align-items: center;
     font-size: 20px;
     border-radius: 20px;
-    background: #d6c9bf;
-    color: #644223;
+    background: #C3CCD8;
+    color: #1A1B1F;
 }
 
 .modal {
@@ -180,11 +189,12 @@ button {
 }
 
 .modal-content {
-    background: white;
+    background: #EEEEEE; /* Жемчужно-белый фон окна */
     padding: 20px;
     border-radius: 10px;
     width: 100%;
     max-width: 420px;
+    color: #1A1B1F;
 }
 
 .form-group {
@@ -197,15 +207,18 @@ button {
 .form-group input[type="text"],
 .form-group input[type="number"] {
     padding: 8px;
-    border: 1px solid #cccccc;
+    border: 1px solid #8B9CBA;
     border-radius: 4px;
     font-size: 14px;
+    background-color: white;
+    color: #1A1B1F;
 }
 
 .form-group input[type="color"] {
     height: 42px;
     border: none;
     background: none;
+    cursor: pointer;
 }
 
 .modal-actions {
@@ -217,7 +230,7 @@ button {
 
 .empty-list {
     text-align: center;
-    color: #888888;
+    color: #1A1B1F;
     padding: 40px 0;
     font-size: 16px;
 }
