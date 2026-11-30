@@ -6,9 +6,15 @@
 }
 
 body {
-    background-color: #C3CCD8; /* Светло-серо-голубой фон */
-    color: #1A1B1F; /* Темный графит для текста */
+body {
+    background-image: url('background.png'); /* Сюда впиши точное имя файла, которое ты загрузила */
+    background-size: cover; /* Растягивает картинку на весь экран */
+    background-position: center; /* Центрирует картинку */
+    background-attachment: fixed; /* Чтобы при прокрутке картинка не уезжала, а стояла на месте */
+    background-color: #C3CCD8; /* Резервный цвет, если картинка не загрузится */
+    color: #1A1B1F;
     padding: 20px;
+
 }
 
 .container {
