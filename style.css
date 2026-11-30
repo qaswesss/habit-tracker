@@ -6,7 +6,6 @@
 }
 
 body {
-body {
     background-image: url('background.png'); /* Сюда впиши точное имя файла, которое ты загрузила */
     background-size: cover; /* Растягивает картинку на весь экран */
     background-position: center; /* Центрирует картинку */
