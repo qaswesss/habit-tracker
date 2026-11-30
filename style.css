@@ -6,6 +6,10 @@
 }
 
 body {
+    background-image: url('Airbrush-IMAGE-ENHANCER-1796042688301-1796042688301.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
     background-color: #C3CCD8;
     color: #1A1B1F;
     padding: 20px;
@@ -103,7 +107,7 @@ button {
 }
 
 .progress-container {
-    background: #C3CCD8;
+    background: #D3DCE5;
     border-radius: 10px;
     height: 22px;
     margin: 10px 0;
@@ -160,7 +164,7 @@ button {
     align-items: center;
     font-size: 20px;
     border-radius: 20px;
-    background: #C3CCD8;
+    background: #D3DCE5;
     color: #1A1B1F;
 }
 
